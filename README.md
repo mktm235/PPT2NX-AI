@@ -1,12 +1,19 @@
 # PPT2NX-AI
 
-Switch 版「ぷよぷよテトリス2」で、AIが対戦相手になります。最大2体まで同時に動作できます。
+Switch 版「ぷよぷよテトリス2」（ぷよテト2）で、AIが対戦相手になります。最大2体まで同時に動作できます。
 より強い敵とswitch上で遊ぶことを目的としています。
 
 > [!WARNING]
 > - 改造した Switch（Atmosphere）向けの非公式ツールです。自己責任で使用してください。
 > - **ネット対戦では動作しません。** オンラインで対戦しようとすると AI は止まり、ゲームを終了するまで動きません。
 > - セガ、任天堂、Zetris の作者とは関係ありません。
+
+<details>
+<summary>English</summary>
+
+PPT2NX-AI is an AI for Puyo Puyo Tetris 2 (PPT2) on the Nintendo Switch: a sysmodule and a Tesla overlay for Atmosphere. The Tetris AI is MisaMino (ported from Zetris), and the Puyo Puyo AI is ama. Two AIs can also play each other. It does not work in online play.
+
+</details>
 
 ## 必要なもの
 
